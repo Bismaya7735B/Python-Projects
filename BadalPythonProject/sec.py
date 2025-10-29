@@ -1,0 +1,10 @@
+num=(72958476)
+a,b=0,0
+while(num>0):
+    digit=(num%10)
+    if(digit%2!=0):
+        a+=digit
+    else:
+        b+=digit
+    num/=10
+print(a,b)

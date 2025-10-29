@@ -1,0 +1,5 @@
+f=open("File","w")
+f.write("Failure is a part of sucess.\nI am sucessful in life.\nI'm very honest")
+f=open("file","r")
+print(f.readline())
+f.close()
